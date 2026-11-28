@@ -45,6 +45,7 @@ h1,h2,h3{font-family:var(--font);font-weight:500;letter-spacing:-.04em;margin:0}
 .img svg{display:block;width:100%;height:100%}
 .cap{display:block;margin-top:.45rem;font:400 .62rem/1.3 var(--mono);color:var(--muted);letter-spacing:.02em}
 .title{position:fixed;left:0;right:0;top:0;z-index:10;display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(4.2rem,10vh,6.5rem) 1rem 0;pointer-events:none}
+@media (max-width:700px){.title{padding-top:max(6.4rem,calc(env(safe-area-inset-top,0px) + 10vh + 1.4rem))}}
 .name{margin:0;font-size:clamp(3rem,min(11vw,17vh),9rem)}
 .name b{display:block;font:500 1em/.9 var(--font);letter-spacing:-.04em;text-transform:uppercase}
 .name i{display:block;font:500 .92em/.9 var(--font);font-style:normal;letter-spacing:-.05em}
@@ -159,7 +160,7 @@ h1,h2,h3{font-family:var(--font);font-weight:500;letter-spacing:-.04em;margin:0}
 .copylink{position:relative}
 .copytip{position:absolute;left:0;top:100%;margin-top:.35rem;font:400 .65rem var(--font);background:var(--ink);color:var(--bg);padding:.25rem .6rem;border-radius:999px;white-space:nowrap;opacity:0;animation:tipfade .25s ease forwards;pointer-events:none}
 @keyframes tipfade{to{opacity:1}}
-@media (max-width:760px){.cf{display:none}}
+
 .phead{display:flex;flex-direction:row;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;margin-bottom:2rem}
 .phead h1{align-self:flex-start}
 .page .phead h1{font:500 clamp(2rem,5.5vw,4.5rem)/1 var(--font);text-transform:uppercase;letter-spacing:-.04em;margin:0}
@@ -339,7 +340,7 @@ h1,h2,h3{font-family:var(--font);font-weight:500;letter-spacing:-.04em;margin:0}
 </div></section>
 
 <section class="view" id="contacto"><div class="cwrap">
-  <div class="cf" aria-hidden="true"><div class="tile amb" style="left:7%;top:22%;width:128px;--ar:3/4;--r:-5deg;--d:9s;--delay:-1s;--e:0.1s"><div class="in"><div class="img" data-s="11"></div></div></div><div class="tile amb" style="right:8%;top:16%;width:108px;--ar:1/1;--r:4deg;--d:11s;--delay:-4s;--e:0.25s"><div class="in"><div class="img" data-s="12"></div></div></div><div class="tile amb" style="left:14%;bottom:16%;width:100px;--ar:1/1;--r:3deg;--d:10s;--delay:-3s;--e:0.4s"><div class="in"><div class="img" data-s="13"></div></div></div><div class="tile amb" style="right:6%;bottom:22%;width:136px;--ar:4/5;--r:-4deg;--d:12s;--delay:-6s;--e:0.55s"><div class="in"><div class="img" data-s="14"></div></div></div></div>
+  <div class="cf" aria-hidden="true"><div class="tile amb" style="left:7%;top:22%;width:clamp(62px,16vw,128px);--ar:3/4;--r:-5deg;--d:9s;--delay:-1s;--e:0.1s"><div class="in"><div class="img" data-s="11"></div></div></div><div class="tile amb" style="right:8%;top:16%;width:clamp(54px,13.5vw,108px);--ar:1/1;--r:4deg;--d:11s;--delay:-4s;--e:0.25s"><div class="in"><div class="img" data-s="12"></div></div></div><div class="tile amb" style="left:14%;bottom:16%;width:clamp(50px,12.5vw,100px);--ar:1/1;--r:3deg;--d:10s;--delay:-3s;--e:0.4s"><div class="in"><div class="img" data-s="13"></div></div></div><div class="tile amb" style="right:6%;bottom:22%;width:clamp(66px,17vw,136px);--ar:4/5;--r:-4deg;--d:12s;--delay:-6s;--e:0.55s"><div class="in"><div class="img" data-s="14"></div></div></div></div>
   <h1 class="name" tabindex="-1" aria-label="Contacto, cuéntame tu idea"><b>Contacto</b><span class="accentfont ctitle">Cuéntame tu idea</span></h1>
   <ul class="clist">
     <li><span>(correo)</span><a class="copylink" data-copy="hola.ainhoaaguirre@gmail.com" href="https://mail.google.com/mail/?view=cm&fs=1&to=hola.ainhoaaguirre@gmail.com" target="_blank" rel="noopener">hola.ainhoaaguirre@gmail.com</a></li>
