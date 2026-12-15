@@ -532,6 +532,7 @@ const PINFO={0:{
   slots:[[1,0],[2,1],[3,2],[4,3]],
   cover:0,
   extraSlots:[[5,4],[6,5]],
+  extraNarrow:460,
   client:'Rosita de Munt',
   scope:'Diseño editorial, dirección de arte, packaging/papelería y encuadernación artesanal',
   lead:'Catálogo de joyas y librito de etiquetas para Rosita de Munt, la marca de joyas de vidrio que María hace a mano en su taller de Torres de Albarracín (Teruel).',
@@ -665,7 +666,7 @@ function detail(n){
   ${info.grid4?`<div class="sec grid4">${rh(1,'')}${rh(2,'')}${rh(3,'')}${rh(4,'')}</div>`:`
   <div class="sec duo">${rh(1,'')}${rh(2,'')}</div>
   <div class="sec">${rh(3,'bigimg')}</div>
-  ${extraSlots.length?`<div class="sec duo" style="grid-template-columns:repeat(${extraSlots.length},1fr);${extraSlots.length===1?'max-width:340px;margin-left:auto;margin-right:auto':''}">${extraSlots.map((_,k)=>rh(4+k,'')).join('')}</div>`:''}`}
+  ${extraSlots.length?`<div class="sec duo" style="grid-template-columns:repeat(${extraSlots.length},1fr);${extraSlots.length===1?'max-width:340px;margin-left:auto;margin-right:auto':info.extraNarrow?`max-width:${info.extraNarrow}px;margin-left:auto;margin-right:auto`:''}">${extraSlots.map((_,k)=>rh(4+k,'')).join('')}</div>`:''}`}
   <div class="dg sec"><span class="lbl tx c1">(siguiente proyecto)</span><p class="about tx c3">${nx[0]}: ${nx[1].toLowerCase()}, ${nx[2]}.</p></div>
   <a class="nxt dg" href="#proyecto-${ni+1}"><div class="im w c23">${media(ni,ni*7+3,coverIdx(ni))}</div><span class="nc c2">${nx[0]}</span></a>
   <div class="dg sec"><h2 class="cta2 c12">Empecemos<br>la conversación</h2><div class="tx c3"><p class="about">Si buscas una imagen propia para tu marca o proyecto, cuéntame qué necesitas.</p><a class="lk" href="#contacto">Contacto</a></div></div>`;
